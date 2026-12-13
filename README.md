@@ -20,4 +20,4 @@ npm run dev
 ```
 
 ## Canlı Adres
-(Netlify linki)
+https://todo-app-kemalcan.netlify.app
