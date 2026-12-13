@@ -1,0 +1,21 @@
+:root { --bg: #dfe7f5; --paper: #ffffff; --ink: #17224d; --blue: #2b4acb; --red: #c2334d; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Bricolage Grotesque', system-ui, sans-serif; }
+main { max-width: 34rem; margin: 3rem auto; padding: 0 1rem; }
+h1 { margin: 0; font-size: clamp(2.5rem, 10vw, 4rem); line-height: 1; }
+header p { margin: .5rem 0 1.5rem; }
+input, button { font: inherit; }
+input:not([type='checkbox']) { flex: 1; min-width: 0; padding: .7rem .9rem; border: 2px solid var(--ink); border-radius: 6px; }
+input[type='checkbox'] { width: 1.25rem; height: 1.25rem; accent-color: var(--blue); }
+button { padding: .7rem 1.1rem; border: 0; border-radius: 6px; background: var(--blue); color: #fff; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.form, .edit { display: flex; gap: .5rem; }
+.edit { flex: 1; min-width: 0; }
+ul { list-style: none; margin: 1.5rem 0 0; padding: 0; background: var(--paper); border-radius: 10px; }
+.item { display: flex; align-items: center; gap: .6rem; padding: .8rem 1rem; }
+.item + .item { border-top: 1px solid var(--bg); }
+.item span { flex: 1; overflow-wrap: anywhere; }
+.done span { text-decoration: line-through; opacity: .5; }
+.ghost { background: none; color: var(--blue); padding: .3rem .4rem; }
+.danger { color: var(--red); }
+.empty { margin-top: 2rem; }
